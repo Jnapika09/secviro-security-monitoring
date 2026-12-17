@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+!sample_data/simulated_security.log
+*.db
+*.db-wal
+*.db-shm
+data/
+.env*
+!.env.example

@@ -1,0 +1,33 @@
+2026-12-17 08:15:10 INFO User maya logged in from 10.24.1.14
+2026-12-17 08:18:42 INFO User liam logged in from 10.24.1.22
+2026-12-17 08:19:05 INFO User rose logged in from 10.24.1.18
+2026-12-17 08:22:05 WARNING Failed login for user admin from 203.0.113.45
+2026-12-17 08:22:24 WARNING Failed login for user admin from 203.0.113.45
+2026-12-17 08:22:48 WARNING Failed login for user admin from 203.0.113.45
+2026-12-17 08:23:12 ERROR Authentication failed for user admin from 203.0.113.45
+2026-12-17 08:23:30 ERROR Authentication failed for user admin from 203.0.113.45
+2026-12-17 08:23:51 ERROR Authentication failed for user admin from 203.0.113.45
+2026-12-17 08:24:10 ERROR Authentication failed for user admin from 203.0.113.45
+2026-12-17 08:24:33 ERROR Authentication failed for user admin from 203.0.113.45
+2026-12-17 08:26:01 INFO User admin logged in from 203.0.113.45
+2026-12-17 08:30:14 WARNING Failed login for user ops_lead from 198.51.100.77
+2026-12-17 08:30:40 WARNING Failed login for user billing_svc from 198.51.100.77
+2026-12-17 08:31:05 WARNING Failed login for user devops from 198.51.100.77
+2026-12-17 08:31:39 WARNING Failed login for user analyst_1 from 198.51.100.77
+2026-12-17 08:40:12 INFO User rose logged out from 10.24.1.18
+2026-12-17 09:01:10 INFO Administrator root started maintenance session from 10.24.0.5
+2026-12-17 09:02:00 WARNING Permission changed for user svc_deploy to role admin by root from 10.24.0.5
+2026-12-17 09:03:18 ERROR Unauthorized access attempt to /api/internal/keys by user contractor_02 from 192.0.2.88
+2026-12-17 09:10:01 ERROR Database connection pool exhausted on shard-02 from 10.24.2.10
+2026-12-17 09:10:12 ERROR Database connection pool exhausted on shard-02 from 10.24.2.10
+2026-12-17 09:10:25 ERROR Upstream payment gateway timeout from 10.24.2.11
+2026-12-17 09:10:36 ERROR Upstream payment gateway timeout from 10.24.2.11
+2026-12-17 09:10:49 ERROR Failed to persist audit record for session from 10.24.2.10
+2026-12-17 09:11:02 ERROR Worker queue timeout on node-03 from 10.24.2.14
+2026-12-17 09:11:15 ERROR Worker queue timeout on node-03 from 10.24.2.14
+2026-12-17 09:11:29 ERROR Redis cache read failure on cluster-east from 10.24.2.15
+2026-12-17 09:11:44 ERROR Redis cache read failure on cluster-east from 10.24.2.15
+2026-12-17 09:11:58 CRITICAL Service health check failing on api-gateway-01 from 10.24.2.10
+2026-12-17 09:12:10 ERROR Retry budget exceeded on api-gateway-01 from 10.24.2.10
+2026-12-17 09:20:00 INFO User maya logged out from 10.24.1.14
+Unstructured diagnostic heartbeat line without standard timestamp header

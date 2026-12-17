@@ -1,0 +1,1 @@
+# LogWatch Python package

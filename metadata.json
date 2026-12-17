@@ -1,0 +1,6 @@
+{
+  "name": "LogWatch",
+  "description": "AI-powered security log monitoring and deterministic threat detection platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
